@@ -1,0 +1,28 @@
+{
+  "name": "Gapjyk - Finance Tracker",
+  "short_name": "Gapjyk",
+  "description": "Personal finance tracker application",
+  "start_url": "./finance-tracker-final.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0f1117",
+  "theme_color": "#0f1117",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'><rect fill='%230f1117' width='192' height='192'/><rect fill='%237b8cff' x='30' y='50' width='130' height='90' rx='8'/><text x='95' y='100' font-size='48' fill='white' text-anchor='middle' dominant-baseline='middle' font-weight='bold'>₼</text></svg>",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "categories": ["finance", "productivity"],
+  "screenshots": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 540 720'><rect fill='%230f1117' width='540' height='720'/></svg>",
+      "sizes": "540x720",
+      "type": "image/svg+xml",
+      "form_factor": "narrow"
+    }
+  ]
+}
